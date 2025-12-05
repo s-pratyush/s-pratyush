@@ -1,16 +1,33 @@
 ## Hi there 👋
+# 💫 About Me
 
-<!--
-**s-pratyush/s-pratyush** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend Developer specializing in building scalable, reliable microservices and data-intensive systems using Python and modern cloud-native tooling.
+Currently working on financial data platforms and compliance solutions, with a focus on performance, observability, and clean API design.
 
-Here are some ideas to get you started:
+- 🔭 Working as Backend Developer at **SteelEYE** (Full-time since June 2023)  
+- 🌱 Deepening expertise in **distributed systems, system design, and high-volume data processing** 
+- 💬 Ask me about **FastAPI, REST APIs, PostgreSQL, Elasticsearch, Kafka, AWS, Azure** 
+- 📫 Reach me at: **s-pratyush@outlook.com** 
+- 🌐 Portfolio links: [LinkedIn](https://linkedin.com/in/pratyush-saxena18) · [GitHub](https://github.com/s-pratyush) 
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🧩 Tech Stack
+
+**Languages**  
+- Python · C/C++ · JavaScript 
+
+**Backend & Frameworks**  
+- FastAPI · Django / DRF · Flask · REST APIs 
+
+**Databases & Search**  
+- PostgreSQL · MySQL · Elasticsearch · Redis 
+
+**Messaging & Streaming**  
+- Kafka
+
+**Cloud & DevOps**  
+- AWS · Azure · Docker · Git · CircleCI · kubernetes
+
+
+
