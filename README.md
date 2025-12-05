@@ -6,7 +6,7 @@ Currently working on financial data platforms and compliance solutions, with a f
 
 - 🔭 Working as Backend Developer at **SteelEYE** (Full-time since June 2023)  
 - 🌱 Deepening expertise in **distributed systems, system design, and high-volume data processing** 
-- 💬 Ask me about **FastAPI, REST APIs, PostgreSQL, Elasticsearch, Kafka, AWS, Azure** 
+- 💬 Ask me about **Python, REST APIs, PostgreSQL, Elasticsearch, Kafka, AWS, Azure** 
 - 📫 Reach me at: **s-pratyush@outlook.com** 
 - 🌐 Portfolio links: [LinkedIn](https://linkedin.com/in/pratyush-saxena18) · [GitHub](https://github.com/s-pratyush) 
 
