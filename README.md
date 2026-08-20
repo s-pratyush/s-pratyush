@@ -4,7 +4,7 @@
 Backend Developer specializing in building scalable, reliable microservices and data-intensive systems using Python and modern cloud-native tooling.
 Currently working on financial data platforms and compliance solutions, with a focus on performance, observability, and clean API design.
 
-- 🔭 Working as Backend Developer at **SteelEYE** (Full-time since June 2023)  
+- 🔭 Working as Backend Developer at **SteelEYE**
 - 🌱 Deepening expertise in **distributed systems, system design, and high-volume data processing** 
 - 💬 Ask me about **Python, REST APIs, PostgreSQL, Elasticsearch, Kafka, AWS, Azure** 
 - 📫 Reach me at: **s-pratyush@outlook.com** 
